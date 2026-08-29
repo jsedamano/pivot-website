@@ -117,7 +117,7 @@ export default function ContactPage() {
                   {method.icon}
                 </motion.div>
                 
-                <h3 className="text-xl font-bold mb-2 text-brand-600 dark:text-brand-400">
+                <h3 className="text-xl font-bold mb-2 text-black dark:text-white">
                   {method.label}
                 </h3>
                 

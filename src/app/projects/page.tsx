@@ -113,7 +113,7 @@ export default function ProjectsPage() {
                   {/* Project Header */}
                   <div className="p-8 md:p-12 pb-6 md:pb-8 flex items-start justify-between gap-4">
                     <motion.h3
-                      className="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-brand-600 dark:text-brand-400 transition-colors duration-300"
+                      className="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-black dark:text-white transition-colors duration-300"
                     >
                       {project.name}
                     </motion.h3>
