@@ -91,6 +91,40 @@ body {
   background-color: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(12px);
 }
+
+.rolling-banner-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: rolling-banner-right 48s linear infinite;
+}
+
+.rolling-banner-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+@keyframes rolling-banner-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rolling-banner-track {
+    animation: none;
+    transform: none;
+  }
+
+  .rolling-banner-group + .rolling-banner-group {
+    display: none;
+  }
+}
+
 .dark .backdrop-glass {
   background-color: rgba(0, 0, 0, 0.3);
 }
