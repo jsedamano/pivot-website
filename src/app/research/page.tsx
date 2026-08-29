@@ -52,51 +52,6 @@ export default function ResearchPage() {
             transition={{ duration: 0.8 }}
             className="card p-8 md:p-12 text-center relative overflow-hidden"
           >
-            {/* Floating Background Elements */}
-            <div className="absolute inset-0 pointer-events-none overflow-hidden">
-              <motion.div
-                animate={{
-                  y: [0, -15, 0],
-                  rotate: [0, 10, 0],
-                  scale: [1, 1.1, 1]
-                }}
-                transition={{
-                  duration: 6,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-                className="absolute top-8 right-8 w-16 h-16 bg-brand-100 dark:bg-brand-900/30 rounded-full opacity-30"
-              />
-              <motion.div
-                animate={{
-                  y: [0, 12, 0],
-                  rotate: [0, -8, 0],
-                  scale: [1, 0.9, 1]
-                }}
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: 2
-                }}
-                className="absolute bottom-12 left-12 w-12 h-12 bg-brand-200 dark:bg-brand-800/40 rounded-full opacity-40"
-              />
-              <motion.div
-                animate={{
-                  y: [0, -8, 0],
-                  x: [0, 6, 0],
-                  rotate: [0, 15, 0]
-                }}
-                transition={{
-                  duration: 7,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: 4
-                }}
-                className="absolute top-1/2 left-8 w-8 h-8 bg-brand-300 dark:bg-brand-700/50 rounded-full opacity-20"
-              />
-            </div>
-
             {/* Main Content */}
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}

@@ -195,47 +195,6 @@ export default function HomePage() {
               </motion.p>
             </motion.div>
 
-            {/* Floating Elements */}
-            <div className="absolute inset-0 pointer-events-none overflow-hidden">
-              <motion.div
-                animate={{
-                  y: [0, -10, 0],
-                  rotate: [0, 5, 0]
-                }}
-                transition={{
-                  duration: 4,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-                className="absolute top-4 right-4 w-8 h-8 bg-brand-100 dark:bg-brand-900/30 rounded-full opacity-50"
-              />
-              <motion.div
-                animate={{
-                  y: [0, 10, 0],
-                  rotate: [0, -5, 0]
-                }}
-                transition={{
-                  duration: 3,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: 1
-                }}
-                className="absolute bottom-6 left-6 w-6 h-6 bg-brand-200 dark:bg-brand-800/40 rounded-full opacity-40"
-              />
-              <motion.div
-                animate={{
-                  y: [0, -8, 0],
-                  x: [0, 4, 0]
-                }}
-                transition={{
-                  duration: 5,
-                  repeat: Infinity,
-                  ease: "easeInOut",
-                  delay: 2
-                }}
-                className="absolute top-1/2 left-4 w-4 h-4 bg-brand-300 dark:bg-brand-700/50 rounded-full opacity-30"
-              />
-            </div>
           </motion.div>
         </div>
       </section>
