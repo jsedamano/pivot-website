@@ -160,7 +160,7 @@ export default function ContactPage() {
               className="inline-block"
             >
               <a
-                href="https://docs.google.com/forms/d/e/1FAIpQLSdl6bHUjqDAY8QrqkEjWrIy6euDNu5ba5RuUGLgANXTr6Cdzg/viewform"
+                href="https://forms.gle/UTVa6fPtqTAcR9Xy5"
                 className="inline-flex items-center gap-2 rounded-xl border border-brand-600 text-brand-600 dark:text-brand-400 hover:bg-brand-600 hover:text-white dark:hover:text-white px-6 py-3 transition font-medium"
               >
                 Apply Here
