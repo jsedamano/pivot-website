@@ -7,6 +7,13 @@ import Link from "next/link";
 import Image from "next/image";
 import { useMounted } from "@/hooks/useMounted";
 
+type ProjectStatus = "Completed" | "Active";
+
+const statusStyles: Record<ProjectStatus, string> = {
+  Completed: "border-green-200 bg-green-100 text-green-700 dark:border-green-400/30 dark:bg-green-500/15 dark:text-green-300",
+  Active: "border-blue-200 bg-blue-100 text-blue-700 dark:border-blue-400/30 dark:bg-blue-500/15 dark:text-blue-300",
+};
+
 export default function ProjectsPage() {
   const mounted = useMounted();
   const { resolvedTheme } = useTheme();
@@ -17,14 +24,16 @@ export default function ProjectsPage() {
       name: "Linear Generator",
       image: "/projects/linear-generator/linear-generator-1.png",
       description: "Wearable power you make. PIVOT’s 3D linear generator harvests everyday motion via Faraday’s law. Charge on the go, power safety gear, cut costs, and lighten the grid load.",
-      slug: "linear-generator"
+      slug: "linear-generator",
+      status: "Completed" as ProjectStatus,
     },
     {
       id: "qm-trading-bot",
       name: "Quantum Mechanics Trading Bot",
       image: "/projects/qm-trading-bot/qm-trading-bot-3.png", 
   description: "A proof‑of‑concept trading bot that uses ideas from physics to handle market uncertainty. It ran on a paper‑trading account and placed automatic trades, not to make money, but to show how physics can power creative, real‑world finance projects.",
-      slug: "qm-trading-bot"
+      slug: "qm-trading-bot",
+      status: "Completed" as ProjectStatus,
     }
   ];
 
@@ -102,12 +111,21 @@ export default function ProjectsPage() {
                   className="card p-0 overflow-hidden cursor-pointer group transition-all duration-300"
                 >
                   {/* Project Header */}
-                  <div className="p-8 md:p-12 pb-6 md:pb-8 flex items-center">
+                  <div className="p-8 md:p-12 pb-6 md:pb-8 flex items-start justify-between gap-4">
                     <motion.h3
                       className="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-brand-600 dark:text-brand-400 transition-colors duration-300"
                     >
                       {project.name}
                     </motion.h3>
+                    <span
+                      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 text-xs font-semibold uppercase tracking-wide ${statusStyles[project.status]}`}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className={`h-2 w-2 rounded-full ${project.status === "Completed" ? "bg-green-500" : "bg-blue-500"}`}
+                      />
+                      {project.status}
+                    </span>
                   </div>
 
                   {/* Project Image */}
