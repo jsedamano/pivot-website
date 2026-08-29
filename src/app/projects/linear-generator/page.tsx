@@ -6,6 +6,7 @@ import { useTheme } from "next-themes";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useMounted } from "@/hooks/useMounted";
 
 
 function ImageGallery() {
@@ -72,7 +73,7 @@ function ImageGallery() {
 								fill
 								sizes="(max-width: 1024px) 90vw, 1200px"
 								className="object-contain"
-								priority
+								preload
 							/>
 						</div>
 						<button
@@ -101,9 +102,8 @@ function ImageGallery() {
 }
 
 export default function LinearGeneratorPage() {
-	const [mounted, setMounted] = useState(false);
+	const mounted = useMounted();
 	const { resolvedTheme } = useTheme();
-	useEffect(() => { setMounted(true); }, []);
 
 	return (
 		<main>
@@ -246,7 +246,7 @@ export default function LinearGeneratorPage() {
 										fill
 										sizes="(max-width: 768px) 80vw, 400px"
 										className="object-contain"
-										priority
+										preload
 									/>
 								</div>
 							</motion.div>

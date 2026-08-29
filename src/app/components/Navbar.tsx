@@ -3,10 +3,11 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Menu } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useTheme } from "next-themes";
 import ThemeToggle from "./ThemeToggle";
 import clsx from "clsx";
+import { useMounted } from "@/hooks/useMounted";
 
 const links = [
   { href: "/about", label: "ABOUT" },
@@ -17,12 +18,8 @@ const links = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
+  const mounted = useMounted();
   const { resolvedTheme } = useTheme();
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   return (
     <header className="sticky top-0 z-50 border-b border-black/5 dark:border-white/10 backdrop-glass">

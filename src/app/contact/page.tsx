@@ -3,11 +3,10 @@
 
 import { motion } from "framer-motion";
 import { useTheme } from "next-themes";
-import { useState, useEffect } from "react";
+import { useMounted } from "@/hooks/useMounted";
 export default function ContactPage() {
-  const [mounted, setMounted] = useState(false);
+  const mounted = useMounted();
   const { resolvedTheme } = useTheme();
-  useEffect(() => { setMounted(true); }, []);
 
   const contactMethods = [
     {
@@ -161,6 +160,8 @@ export default function ContactPage() {
             >
               <a
                 href="https://forms.gle/UTVa6fPtqTAcR9Xy5"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-brand-600 text-brand-600 dark:text-brand-400 hover:bg-brand-600 hover:text-white dark:hover:text-white px-6 py-3 transition font-medium"
               >
                 Apply Here

@@ -3,13 +3,12 @@
 
 import { motion } from "framer-motion";
 import { useTheme } from "next-themes";
-import { useState, useEffect } from "react";
 import Link from "next/link";
+import { useMounted } from "@/hooks/useMounted";
 
 export default function ResearchPage() {
-  const [mounted, setMounted] = useState(false);
+  const mounted = useMounted();
   const { resolvedTheme } = useTheme();
-  useEffect(() => { setMounted(true); }, []);
 
   return (
     <main>

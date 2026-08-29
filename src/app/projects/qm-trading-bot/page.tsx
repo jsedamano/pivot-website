@@ -3,15 +3,14 @@
 
 import { motion } from "framer-motion";
 import { useTheme } from "next-themes";
-import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useMounted } from "@/hooks/useMounted";
 
 
 export default function QuantumMechanicsTradingBotPage() {
-	const [mounted, setMounted] = useState(false);
+	const mounted = useMounted();
 	const { resolvedTheme } = useTheme();
-	useEffect(() => { setMounted(true); }, []);
 
 	return (
 		<main>
@@ -194,7 +193,7 @@ export default function QuantumMechanicsTradingBotPage() {
 								fill
 								sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 50vw"
 								className="object-cover"
-								priority
+								preload
 							/>
 						</div>
 

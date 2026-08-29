@@ -2,17 +2,13 @@
 
 import { motion } from "framer-motion";
 import { useTheme } from "next-themes";
-import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { useMounted } from "@/hooks/useMounted";
 
 export default function AboutPage() {
-  const [mounted, setMounted] = useState(false);
+  const mounted = useMounted();
   const { resolvedTheme } = useTheme();
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const containerVariants = {
     hidden: { opacity: 0 },
@@ -217,7 +213,7 @@ export default function AboutPage() {
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 40vw, 33vw"
                   className="object-cover"
-                  priority
+                  preload
                 />
               </div>
               <div className="p-5 md:p-6 w-full md:w-2/3 text-left flex flex-col justify-center gap-2">

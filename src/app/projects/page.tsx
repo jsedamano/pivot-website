@@ -3,14 +3,13 @@
 
 import { motion } from "framer-motion";
 import { useTheme } from "next-themes";
-import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
+import { useMounted } from "@/hooks/useMounted";
 
 export default function ProjectsPage() {
-  const [mounted, setMounted] = useState(false);
+  const mounted = useMounted();
   const { resolvedTheme } = useTheme();
-  useEffect(() => { setMounted(true); }, []);
 
   const projects = [
     {
@@ -122,7 +121,7 @@ export default function ProjectsPage() {
                         fill
                         sizes="(max-width: 768px) 100vw, (max-width: 1024px) 100vw, 100vw"
                         className="object-cover"
-                        priority={index === 0}
+                        preload={index === 0}
                       />
                     </motion.div>
                   </div>

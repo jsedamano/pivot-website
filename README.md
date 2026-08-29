@@ -1,7 +1,7 @@
 # PIVOT Website
 
-[![Next.js](https://img.shields.io/badge/Next.js-15.5.4-black?style=flat-square&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-18-blue?style=flat-square&logo=react)](https://reactjs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.3.3-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.2-blue?style=flat-square&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
 
@@ -15,11 +15,11 @@ A modern, responsive website for **PIVOT** (Physics-driven Innovation for Virgin
 - **Interactive Animations**: Smooth transitions using Framer Motion
 - **Project Showcase**: Detailed project pages with rich content
 - **Contact Integration**: Direct links to email, LinkedIn, and Instagram
-- **Performance Optimized**: Built with Next.js 15 and Turbopack for fast loading
+- **Performance Optimized**: Built with Next.js 16 and Turbopack for fast loading
 
 ## 🏗️ Tech Stack
 
-- **Framework**: [Next.js 15.5.4](https://nextjs.org/) with App Router
+- **Framework**: [Next.js 16.3.3](https://nextjs.org/) with App Router
 - **Language**: [TypeScript](https://www.typescriptlang.org/)
 - **Styling**: [Tailwind CSS v4](https://tailwindcss.com/)
 - **Animations**: [Framer Motion](https://motion.dev/)
