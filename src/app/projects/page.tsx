@@ -36,6 +36,14 @@ export default function ProjectsPage() {
       status: "Active" as ProjectStatus,
     },
     {
+      id: "sensory-substitution",
+      name: "Sensory Substitution",
+      image: "/projects/sensory-substitution%20/sensory-substitution-1.png",
+      description: "An early-stage research project exploring how visual information about objects and space can be translated into vibrotactile patterns, creating a new pathway for spatial awareness without relying on sight.",
+      slug: "sensory-substitution",
+      status: "Active" as ProjectStatus,
+    },
+    {
       id: "linear-generator",
       name: "Linear Generator",
       image: "/projects/linear-generator/linear-generator-1.png",
