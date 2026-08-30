@@ -51,7 +51,7 @@ export default function SentioPage() {
               style={{ color: mounted && resolvedTheme === "dark" ? "#d1d5db" : "#4b5563" }}
             >
               A wrist-worn device that combines biometric signals, motion data, and personalized machine
-              learning to recognize stress-related patterns and respond with real-time haptic feedback.
+              learning to recognize emotion-related patterns and respond with real-time haptic feedback.
             </motion.p>
           </div>
         </div>
@@ -65,7 +65,7 @@ export default function SentioPage() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.8 }}
-            className="mb-16 grid gap-12 md:grid-cols-2"
+            className="mb-16 grid gap-12 md:grid-cols-2 md:items-center"
           >
             <div>
               <h2 className="mb-6 text-3xl font-bold">Project Overview</h2>
@@ -111,41 +111,42 @@ export default function SentioPage() {
             transition={{ duration: 0.8 }}
             className="mb-16"
           >
-            <h2 className="mb-8 text-center text-3xl font-bold">How Sentio Works</h2>
-            <div className="grid gap-6 md:grid-cols-3">
-              {[
-                {
-                  icon: "⌚",
-                  title: "Sense",
-                  description: "Biometric sensors and motion tracking capture changes throughout the day.",
-                },
-                {
-                  icon: "🧠",
-                  title: "Learn",
-                  description: "Machine learning adapts the analysis to each user’s individual patterns.",
-                },
-                {
-                  icon: "📳",
-                  title: "Respond",
-                  description: "A discreet haptic cue brings attention to a detected emotion or habit.",
-                },
-              ].map((step, index) => (
-                <motion.div
-                  key={step.title}
-                  initial={{ opacity: 0, y: 20 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, margin: "-100px" }}
-                  transition={{ duration: 0.6, delay: 0.1 * index }}
-                  whileHover={{ scale: 1.04 }}
-                  className="card p-6 text-center"
-                >
-                  <div className="mb-3 text-4xl" aria-hidden="true">{step.icon}</div>
-                  <h3 className="mb-2 text-lg font-bold">{step.title}</h3>
-                  <p className="text-sm leading-relaxed" style={{ color: bodyTextColor }}>
-                    {step.description}
-                  </p>
-                </motion.div>
-              ))}
+            <div className="card mx-auto max-w-3xl p-5 md:p-6">
+              <h2 className="mb-4 text-center text-xl font-bold">How Sentio Works</h2>
+              <div className="grid divide-y divide-black/5 dark:divide-white/10 md:grid-cols-3 md:divide-x md:divide-y-0">
+                {[
+                  {
+                    icon: "⌚",
+                    title: "Sense",
+                    description: "Biometric sensors and motion tracking capture changes throughout the day.",
+                  },
+                  {
+                    icon: "🧠",
+                    title: "Learn",
+                    description: "Machine learning adapts the analysis to each user’s individual patterns.",
+                  },
+                  {
+                    icon: "📳",
+                    title: "Respond",
+                    description: "A discreet haptic cue brings attention to a detected emotion or habit.",
+                  },
+                ].map((step, index) => (
+                  <motion.div
+                    key={step.title}
+                    initial={{ opacity: 0, y: 12 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true, margin: "-100px" }}
+                    transition={{ duration: 0.5, delay: 0.08 * index }}
+                    className="px-3 py-4 text-center md:py-1"
+                  >
+                    <div className="mb-1.5 text-2xl" aria-hidden="true">{step.icon}</div>
+                    <h3 className="mb-1 text-sm font-bold">{step.title}</h3>
+                    <p className="text-sm leading-relaxed" style={{ color: bodyTextColor }}>
+                      {step.description}
+                    </p>
+                  </motion.div>
+                ))}
+              </div>
             </div>
           </motion.div>
 
