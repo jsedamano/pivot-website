@@ -28,6 +28,14 @@ export default function ProjectsPage() {
       status: "Active" as ProjectStatus,
     },
     {
+      id: "anc-bubble",
+      name: "ANC Bubble",
+      image: "/projects/anc-bubble/anc-bubble-1.png",
+      description: "An experimental speaker system designed to create a contact-free bubble of quiet by detecting surrounding noise and generating precisely controlled anti-noise around the listener.",
+      slug: "anc-bubble",
+      status: "Active" as ProjectStatus,
+    },
+    {
       id: "linear-generator",
       name: "Linear Generator",
       image: "/projects/linear-generator/linear-generator-1.png",
