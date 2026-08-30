@@ -51,7 +51,7 @@ export default function SentioPage() {
               style={{ color: mounted && resolvedTheme === "dark" ? "#d1d5db" : "#4b5563" }}
             >
               A wrist-worn device that combines biometric signals, motion data, and personalized machine
-              learning to recognize stress-related patterns and respond with real-time haptic feedback.
+              learning to recognize emotion-related patterns and respond with real-time haptic feedback.
             </motion.p>
           </div>
         </div>
@@ -71,8 +71,9 @@ export default function SentioPage() {
               <h2 className="mb-6 text-3xl font-bold">Project Overview</h2>
               <div className="space-y-4 leading-relaxed">
                 <p style={{ color: bodyTextColor }}>
-                  Over 75% of the population suffers from symptoms of stress. Sentio is our approach to
-                  making those patterns easier to recognize in the moment, using a wearable that can remain
+                  Over 75% of the population suffers from symptoms of stress, and that is only one of many 
+                  emotions people can deal with on a daily basis. Sentio is our approach to making those
+                  atterns easier to recognize in the moment, using a wearable that can remain
                   with the user throughout the day.
                 </p>
                 <p style={{ color: bodyTextColor }}>
