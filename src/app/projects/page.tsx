@@ -20,6 +20,14 @@ export default function ProjectsPage() {
 
   const projects = [
     {
+      id: "sentio",
+      name: "Sentio",
+      image: "/projects/sentio/sentio-3.png",
+      description: "A wrist-worn system that combines biometric and motion sensing with personalized machine learning to predict stress-linked emotional states and habits, then responds with real-time haptic feedback.",
+      slug: "sentio",
+      status: "Active" as ProjectStatus,
+    },
+    {
       id: "linear-generator",
       name: "Linear Generator",
       image: "/projects/linear-generator/linear-generator-1.png",
@@ -34,7 +42,7 @@ export default function ProjectsPage() {
   description: "A proof‑of‑concept trading bot that uses ideas from physics to handle market uncertainty. It ran on a paper‑trading account and placed automatic trades, not to make money, but to show how physics can power creative, real‑world finance projects.",
       slug: "qm-trading-bot",
       status: "Completed" as ProjectStatus,
-    }
+    },
   ];
 
   return (
