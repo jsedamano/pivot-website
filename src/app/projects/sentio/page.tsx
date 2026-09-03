@@ -71,8 +71,9 @@ export default function SentioPage() {
               <h2 className="mb-6 text-3xl font-bold">Project Overview</h2>
               <div className="space-y-4 leading-relaxed">
                 <p style={{ color: bodyTextColor }}>
-                  Over 75% of the population suffers from symptoms of stress. Sentio is our approach to
-                  making those patterns easier to recognize in the moment, using a wearable that can remain
+                  Over 75% of the population suffers from symptoms of stress, and that is only one of many 
+                  emotions people can deal with on a daily basis. Sentio is our approach to making those
+                  patterns easier to recognize in the moment, using a wearable that can remain
                   with the user throughout the day.
                 </p>
                 <p style={{ color: bodyTextColor }}>
@@ -199,7 +200,7 @@ export default function SentioPage() {
                   <h3 className="mb-2 text-xl font-bold">Board Layout</h3>
                   <p className="text-sm leading-relaxed" style={{ color: bodyTextColor }}>
                     The current PCB layout brings the sensing, processing, communication, and feedback
-                    components into a wearable footprint.
+                    components into a wearable footprint at a size smaller than 1" x 1.5".
                   </p>
                 </div>
               </div>
@@ -217,7 +218,7 @@ export default function SentioPage() {
                 <div className="p-6">
                   <h3 className="mb-2 text-xl font-bold">Electrical Schematic</h3>
                   <p className="text-sm leading-relaxed" style={{ color: bodyTextColor }}>
-                    The schematic maps how the individual hardware systems connect before the design is
+                    The schematic maps how the individual sensor systems connect to the MCU before the design is
                     assembled and tested.
                   </p>
                 </div>
